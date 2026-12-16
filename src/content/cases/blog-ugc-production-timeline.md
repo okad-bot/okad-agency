@@ -18,7 +18,7 @@ faqs:
     a: "Most brands on Meta and TikTok need fresh creative every 2-4 weeks to stay ahead of ad fatigue. Brands spending over $10,000 per month on ads typically need new batches every 2 weeks. The ideal setup is a monthly retainer that delivers 10-30 new creatives per cycle, with a mix of new concepts and variations on proven winners. This keeps the ad account fed without production gaps."
 ---
 
-Six out of ten brands that book a call with us ask the same question within the first five minutes: how long does this take?
+Six out of ten brands that email us ask the same question within the first five minutes: how long does this take?
 
 The honest answer: 2-3 weeks for the first batch of UGC ads. 7-10 days for every batch after that. 5-7 business days for statics only. And 24-48 hours for AI-assisted static content.
 
@@ -157,7 +157,7 @@ To figure out whether your production cadence matches your needs, see our guide 
 
 *For Dating.com, we deliver new creator batches every 2 weeks on an ongoing retainer. The first batch took 3 weeks. Every batch since takes 7-10 days because strategy, creators, and brand templates are established. [See the full case study](/cases/dating-com-creator-content/).*
 
-When [Olga Kad](https://www.linkedin.com/in/o-kad) and the [OKAD](https://okad.agency) team onboard a new client, we set timeline expectations on the first call and build the production schedule around the client's approval capacity. If a client can only review creative once a week, we plan around that. If they can approve within 24 hours, we move to a faster cadence.
+When [Olga Kad](https://www.linkedin.com/in/o-kad) and the [OKAD](https://okad.agency) team onboard a new client, we set timeline expectations in the first email and build the production schedule around the client's approval capacity. If a client can only review creative once a week, we plan around that. If they can approve within 24 hours, we move to a faster cadence.
 
 The [modular production system](/blog/blog-modular-creative-production/) OKAD uses means different deliverables can run in parallel. Statics go live in Week 1 while video is still in production. By Week 3, the client has both formats running — and the statics have already generated performance data that informs the video strategy.
 

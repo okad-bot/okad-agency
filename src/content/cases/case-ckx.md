@@ -67,7 +67,7 @@ The design system was built to be self-sufficient — ChainKeyX's internal team 
 ![ChainKeyX platform UX/UI design system and user flows](https://framerusercontent.com/images/UhKHl8oBRRD9tL2KLLdJpWUkI14.jpg?width=2800&height=6261)
 
 - **Cross-cultural design sensitivity (Asia + Global)** — Asian crypto markets value clean, structured aesthetics. We adapted visual cues and microcopy accordingly, avoiding Western-centric design patterns that could feel unfamiliar to the primary user base.
-- **Global team communication** — Different accents, time zones, and async updates made miscommunication a risk. We documented everything, recorded calls, and kept sprint cycles tight. Figma comments and Loom walkthroughs replaced most live meetings.
+- **Global team communication** — Different accents, time zones, and async updates made miscommunication a risk. We documented everything, recorded walkthroughs, and kept sprint cycles tight. Figma comments and Loom walkthroughs replaced most live meetings.
 - **Investor-first thinking** — Every section answered: "Why should I care?" and "Can I trust this?" We treated the landing page as a visual pitch deck, structuring the scroll flow to mirror the narrative arc of an investor presentation.
 
 ## What Made This Project Unique

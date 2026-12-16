@@ -8,7 +8,7 @@ cover: "/images/cases/case-msu-sync.jpg"
 coverAlt: "SUNC Moscow State University alumni merchandise collection featuring classic university-style t-shirt designs"
 faqs:
   - q: "How did you design without a detailed brief from the client?"
-    a: "We presented three distinct concepts early on — NFT-inspired, programmer-style, and classic university — to give the client immediate visual options. This let us capture preferences in a single call and move fast without a traditional brief."
+    a: "We presented three distinct concepts early on — NFT-inspired, programmer-style, and classic university — to give the client immediate visual options. This let us capture preferences in a single round and move fast without a traditional brief."
   - q: "How do you design merch that appeals to a younger alumni audience?"
     a: "We shifted from the previous 45+ aesthetic by incorporating modern trends (digital art, code-style graphics) alongside clean minimalism. Having team members who were SUNC alumni themselves gave us direct insight into the 18-35 demographic."
   - q: "What made the classic university concept win over the other directions?"
@@ -31,7 +31,7 @@ The generational shift was the central design problem. The existing merch featur
 
 ## Design Approach
 
-Instead of waiting for a traditional brief, we created three concepts to present in a single call, with each designer on the team proposing a distinct direction. This multi-concept approach let the client react to concrete visuals rather than abstract descriptions — a method that consistently produces faster alignment and stronger outcomes, especially when the brief is open-ended.
+Instead of waiting for a traditional brief, we created three concepts to present in a single round, with each designer on the team proposing a distinct direction. This multi-concept approach let the client react to concrete visuals rather than abstract descriptions — a method that consistently produces faster alignment and stronger outcomes, especially when the brief is open-ended.
 
 ![Three design concept explorations based on the SUNC cube symbol](https://framerusercontent.com/images/lS4NIfg6lnXMQltHgSsXKLozgiE.jpg?width=2800&height=1686)
 

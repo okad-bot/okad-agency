@@ -20,7 +20,7 @@ faqs:
     a: "Absolutely — this is the core of the static-first testing approach. Take your top 3-5 winning static ads, extract the headline, hook, and key visual concept from each, and use them as the script framework for video production. The video becomes the winning message in a more engaging format, not a guess. Brands that follow this method see 60-80% of their video ads hit performance benchmarks on the first version, compared to 15-25% when scripting video from scratch."
 ---
 
-Every brand that books a call with us asks some version of the same question: should we start with video or statics?
+Every brand that emails us asks some version of the same question: should we start with video or statics?
 
 The answer is almost always statics first. Not because statics are inherently better — they are not — but because the economics of testing make statics the smarter first move. And the brands that ignore this advice consistently waste their first $2,000-$5,000 on video ads that underperform statics costing a fifth as much.
 

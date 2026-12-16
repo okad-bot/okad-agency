@@ -16,7 +16,7 @@ faqs:
     a: "The breakeven point is around 10 videos per month. Below that, managing 2-3 creators yourself is feasible. Above 10, the time spent on sourcing, briefing, chasing deliverables, reviewing footage, requesting revisions, and editing adds up to 15-25 hours per month — more than the agency premium costs. If you also need strategy (what to test, which angles, which hooks), an agency pays for itself even at lower volumes."
   - q: "How much should a first UGC test cost?"
     a: "A meaningful first test requires 5-10 finished videos across 2-3 concepts, which costs $500-$2,000 at most agencies. This gives you enough data to identify which creator style, script angle, and visual format your audience responds to. Spending less than $500 usually means too few variations to learn anything. Spending more than $2,000 before validating a concept is premature."
-  - q: "Why do agency prices vary so much from call to call?"
+  - q: "Why do agency prices vary so much from quote to quote?"
     a: "Because most agencies customize quotes based on your specific needs: video complexity (talking head vs multi-scene), creator tier (new vs experienced), number of variations per concept, usage rights scope, and whether you need strategy or just production. A $100 video is a simple talking head with basic editing. A $500 video includes custom scripting, talent casting, multi-scene production, professional editing, and perpetual usage rights. Ask for a line-item breakdown so you can compare apples to apples."
 ---
 
@@ -105,7 +105,7 @@ Locked-in capacity at a lower per-unit cost. The agency allocates a team to your
 | Retainer Tier | Monthly Cost | What You Get | Per-Video Effective Rate |
 |---|---|---|---|
 | Test & Learn | $2,500-$3,500 | 10 creatives, strategy, 1 creator sourced, weekly reporting | $250-$350 |
-| Scale What Works | $3,500-$5,000 | 20-30 creatives, 1-3 creators, A/B testing, bi-weekly strategy calls | $115-$250 |
+| Scale What Works | $3,500-$5,000 | 20-30 creatives, 1-3 creators, A/B testing, bi-weekly strategy reviews | $115-$250 |
 | Always-On | $5,000-$10,000+ | 30+ creatives, dedicated strategist, priority turnaround, whitelisting | $165-$330 |
 
 **Best for:** Brands spending $5,000+/month on ads. Teams that need consistent creative volume. Accounts where [ad fatigue](/blog/blog-ad-fatigue-prevention/) is the primary bottleneck.

@@ -172,7 +172,7 @@ If you are ready to test UGC with senior creators, start here:
 
 The biggest mistake brands make is treating 60+ UGC as a one-off experiment. The value compounds over time as you build creator relationships, refine scripts for the demographic, and accumulate performance data that no competitor has.
 
-We have built this playbook across four major campaigns and 160+ videos. If you are targeting adults over 60 and struggling to find creators who match your audience, [reach out](/contacts/) — this is one of the few areas where real production data exists, and we have it.
+We have built this playbook across four major campaigns and 160+ videos. If you are targeting adults over 60 and struggling to find creators who match your audience, [email me](mailto:olga@okad.agency?subject=UGC%20for%20over-60%20audiences) — this is one of the few areas where real production data exists, and we have it.
 
 ## Related Reading
 

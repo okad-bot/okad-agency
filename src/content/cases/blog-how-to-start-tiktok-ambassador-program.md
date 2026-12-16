@@ -77,7 +77,7 @@ Discord is your operational hub. For smaller networks (under 10 creators), Whats
 - **#viral-sounds-and-trends** — Share trending audio, format inspiration, and competitor content worth studying. Encourage creators to contribute.
 - **#creator-name (private)** — Each creator gets a private channel for personalized feedback, content review, and 1-on-1 communication. Name them consistently (fmc-sarah, fmc-marcus, fmc-diana).
 
-**Key management tip:** Do not hesitate to jump on 1-on-1 calls for direct feedback when needed. Text feedback on video content is slow and often misunderstood. A 5-minute video call replaces 20 messages and gets the creator moving faster.
+**Key management tip:** Do not hesitate to give direct 1-on-1 feedback when needed. Text feedback on video content is slow and often misunderstood. A short 1-on-1 walkthrough replaces 20 messages and gets the creator moving faster.
 
 Give as much guidance as possible for each set of videos — unless you have already found a formula that works. Once a format is proven, the brief can be shorter because the creator has references to follow.
 
@@ -93,7 +93,7 @@ At 30+ creators, you are running a content operation, not a side project. The sy
 | Content review | Watch every video | Spot-check + flag system | Dedicated reviewer role |
 | Payment | Manual transfers | Spreadsheet tracking | Payment automation tool |
 | Creator sourcing | Ad hoc | Monthly intake | Always-on application funnel |
-| Feedback | 1-on-1 calls | Private channels | Structured review sessions 2x/week |
+| Feedback | 1-on-1 feedback | Private channels | Structured review sessions 2x/week |
 
 **Expect churn.** Creators leave — some find better gigs, some lose interest, some underperform. Plan for 15-20% monthly turnover. Always have a bench of 5-10 vetted creators ready to onboard. The brands that scale past 30 treat sourcing as a continuous process, not a one-time recruitment drive.
 

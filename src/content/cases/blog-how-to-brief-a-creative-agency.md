@@ -185,7 +185,7 @@ Agencies are not trying to squeeze your maximum budget out of you. We are trying
 Once we receive your brief, here is what we do with it:
 
 1. **Internal review.** The team reads the brief and flags questions or missing information. This takes one to two business days.
-2. **Clarification call.** We schedule a 30-minute call to fill gaps, align on priorities, and confirm scope. This is not a sales call — it is a working session.
+2. **Clarification round.** We send our questions in writing to fill gaps, align on priorities, and confirm scope. This is not a sales pitch — it is a working exchange.
 3. **Proposal.** We send a scoped proposal with deliverables, timeline, and cost. You approve, request changes, or decline. No pressure.
 4. **Kickoff.** Once approved, we start with a kickoff meeting where we walk through the brief together with the full team.
 

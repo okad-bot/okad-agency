@@ -60,7 +60,7 @@ This does not mean one button per page. It means one *intent* per section. If yo
 
 **Contrast is mandatory.** The button must be the highest-contrast element in its section. If your background is white and your brand color is light blue, that light blue button will disappear. Use a darker shade or a complementary color.
 
-**Action-oriented copy.** "Get started" outperforms "Submit." "See our work" outperforms "Portfolio." "Book a free call" outperforms "Contact us." The button text should describe what happens next, not label a page.
+**Action-oriented copy.** "Get started" outperforms "Submit." "See our work" outperforms "Portfolio." "Send my ads" outperforms "Contact us." The button text should describe what happens next, not label a page.
 
 **Repeat the primary CTA.** On long-scroll pages, the main CTA should appear at minimum three times: above the fold, after your strongest proof section, and at the bottom. Visitors who scroll to the end without converting need one more prompt. For our [website design projects](/design), we always wire in a sticky CTA on mobile that stays visible during scroll — it consistently outperforms static buttons.
 
