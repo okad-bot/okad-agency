@@ -165,4 +165,4 @@ The [modular production system](/blog/blog-modular-creative-production/) OKAD us
 
 OKAD delivers creative strategy and ad production as one service — from research and briefs to tested, scaling creatives. First batch in 2-3 weeks, ongoing batches every 7-10 days. Statics in as little as 48 hours.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

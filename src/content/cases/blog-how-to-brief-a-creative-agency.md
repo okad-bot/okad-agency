@@ -197,7 +197,7 @@ Every hour you spend on the brief saves three to five hours in revisions, misali
 
 For website projects specifically, our guide on [how to design a website that converts](/blog/blog-how-to-design-a-website-that-converts/) shows the structural principles we apply. We built our intake process around these seven sections because they work. They give our designers and developers what they need to move fast and deliver work that hits the mark on the first or second round — not the fifth.
 
-If you have a project in mind, [start a project](/#contact) and send us your brief. If you want to talk through scope before writing anything, [book a call](/#contact) and we will help you figure out what you need.
+If you have a project in mind, [start a project](/#contact) and send us your brief. If you want to talk through scope before writing anything, [email me](/#contact) and we will help you figure out what you need.
 
 ## Work With OKAD
 

@@ -175,4 +175,4 @@ For brands building their own [creator networks](/blog/blog-how-to-build-creator
 
 OKAD sources, vets, and manages UGC creators across 40+ countries as part of a full creative production service. You brief us. We match creators, manage production, handle rights, and deliver tested creative. No sourcing delays. No vetting risk.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your target markets and monthly volume — we reply with a creator matching plan and rate estimate.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your target markets and monthly volume — we reply with a creator matching plan and rate estimate.

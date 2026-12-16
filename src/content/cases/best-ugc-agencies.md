@@ -34,7 +34,7 @@ Full disclosure: I run a UGC agency, OKAD, and it's on this list. I've tried to 
 
 ## 1. OKAD
 
-Video ad creative testing for e-commerce and apps. Research, scripts, 600+ vetted creators, native editing, and a look at the numbers after every batch. You can start without a call: 10 ready-to-run videos and a testing plan for $500 in 5 business days. Monthly plans from $2,500.
+Video ad creative testing for e-commerce and apps. Research, scripts, 600+ vetted creators, native editing, and a look at the numbers after every batch. You can start online: 10 ready-to-run videos and a testing plan for $500 in 5 business days. Monthly plans from $2,500.
 
 Proof: for a consumer AI app I made 160+ ads in four months, with cost per customer 35% below the account average ([case](/cases/creative-testing-ai-app-meta-ads)). For ZenToes, a Walmart launch batch built from existing footage with zero new shoots ([case](/cases/zentoes-walmart-launch-ads)).
 

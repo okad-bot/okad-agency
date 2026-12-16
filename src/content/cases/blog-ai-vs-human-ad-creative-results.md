@@ -156,4 +156,4 @@ The result is [creative testing](/blog/blog-ai-creative-testing/) at AI speed wi
 
 OKAD runs both AI and human creative production under one roof — no separate vendors, no coordination overhead. Strategy, testing, production, and scaling in one retainer.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

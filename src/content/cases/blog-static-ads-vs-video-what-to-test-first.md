@@ -162,4 +162,4 @@ The results speak for themselves: clients who follow the static-first framework 
 
 OKAD produces both static and video ad creative as part of a full creative strategy service — research, testing, production, and iteration in one retainer. We start with statics to find your winning angles, then scale with video. No guessing, no wasted production budget.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

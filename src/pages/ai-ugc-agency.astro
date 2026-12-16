@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/okad-house.css';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 const ORDER = '/#offer';
 
 const whatIMake = [
@@ -91,7 +91,7 @@ const breadcrumbSchema = {
         <p style="margin-top:16px;color:var(--soft,#4d4d49)">I use AI where it saves money and keep a human where it makes the ad believable. The result: more videos to test for the same budget, without the uncanny look.</p>
         <div class="row" style="margin-top:32px">
           <a class="btn" href={ORDER}>Order 10 videos &middot; $500</a>
-          <a class="btn ghost" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn ghost" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>
@@ -211,7 +211,7 @@ const breadcrumbSchema = {
         <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">Get 10 video ads in 5 days. AI where it saves money, a human where it matters.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
           <a class="btn" href={ORDER}>Order 10 videos &middot; $500</a>
-          <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn dew" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>

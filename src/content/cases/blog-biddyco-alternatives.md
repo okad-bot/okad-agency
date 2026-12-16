@@ -155,4 +155,4 @@ For a transparent breakdown of what full-service agencies actually charge, see o
 
 OKAD handles UGC production as part of a full [creative strategy](/blog/blog-what-is-ugc-agency/) service — research, scripting, creator matching, production, editing, and performance optimization in one retainer. No per-video surprises. No platform fees.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your current monthly video volume and ad spend — we will reply with a specific plan and pricing.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your current monthly video volume and ad spend — we will reply with a specific plan and pricing.

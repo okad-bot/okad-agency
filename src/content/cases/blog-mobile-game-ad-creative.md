@@ -147,4 +147,4 @@ For brands applying [creative testing methodology](/blog/blog-creative-testing-m
 
 OKAD produces ad creative and runs structured testing programs for apps, games, and DTC brands — from strategy and scripts to production and performance reporting. No per-asset pricing. No retainer lock-in.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

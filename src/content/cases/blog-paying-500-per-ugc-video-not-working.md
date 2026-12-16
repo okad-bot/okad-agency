@@ -115,4 +115,4 @@ The agency value is not "better creators." It is the strategy, testing system, a
 
 OKAD produces ad creative and runs structured testing programs for brands that have outgrown the "hire a creator and hope" phase. Strategy, scripting, creator matching, production, and testing in one retainer. No per-asset pricing. No retainer lock-in.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend, how many creatives you test per month, and what is not working.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend, how many creatives you test per month, and what is not working.

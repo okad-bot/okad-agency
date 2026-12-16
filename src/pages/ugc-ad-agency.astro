@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/okad-house.css';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 const ORDER = '/#offer';
 
 const cases = [
@@ -18,7 +18,7 @@ const comparison = [
   { col: 'Hook variations', marketplace: 'Extra or none', freelance: 'Rarely', okad: '3 to 5 per video' },
   { col: 'Quality control', marketplace: 'Varies', freelance: 'Varies', okad: 'Every video before you see it' },
   { col: 'What happens after launch', marketplace: 'Nothing', freelance: 'Nothing', okad: 'I read the numbers and plan the next batch' },
-  { col: 'Start', marketplace: 'Per video', freelance: 'Per video', okad: '10 videos for $500, no call' },
+  { col: 'Start', marketplace: 'Per video', freelance: 'Per video', okad: '10 videos for $500, online' },
 ];
 
 const steps = [
@@ -29,7 +29,7 @@ const steps = [
 
 const faqs = [
   { q: 'What is a UGC ad agency?', a: 'An agency that makes creator-style video ads for paid social: it finds creators, writes scripts, edits and delivers ads ready to run on Meta and TikTok. A good one also tests them and tells you which ones to scale.' },
-  { q: 'Do I need a call to start?', a: 'No. The $500 starter is ordered online. Calls are for monthly plans.' },
+  { q: 'How do I start?', a: 'The $500 starter is ordered online. For monthly plans, email me and I reply within 24 business hours.' },
   { q: 'Can the ads run from the creator\'s account?', a: 'Yes, through Meta Partnership Ads or TikTok Spark Ads. See whitelisting and partnership ads.' },
   { q: 'Do you work with apps and software?', a: 'Yes. Four of my case studies are apps: an AI app, a dating app, a drawing app and an edtech app. See Tech UGC.' },
   { q: 'How fast?', a: 'The starter batch in 5 business days. Monthly plans run in batches every 1 to 2 weeks.' },
@@ -83,7 +83,7 @@ const breadcrumbSchema = {
         <p style="margin-top:16px;color:var(--soft,#4d4d49)">That means research before scripts, 3 to 5 hooks per video, creators matched to your buyer, and a look at the numbers after every batch. Then I make more of what worked and drop what didn't.</p>
         <div class="row" style="margin-top:32px">
           <a class="btn" href={ORDER}>Order 10 videos &middot; $500</a>
-          <a class="btn ghost" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn ghost" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>
@@ -216,7 +216,7 @@ const breadcrumbSchema = {
     <section style="max-width:900px;margin:0 auto;padding:48px 24px">
       <h2 style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:16px">Pricing</h2>
       <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--soft,#4d4d49);font-size:15px">
-        <li><strong>Starter, no call:</strong> 10 ready-to-run videos, a testing plan, 5 business days, <strong>$500</strong>.</li>
+        <li><strong>Starter, order online:</strong> 10 ready-to-run videos, a testing plan, 5 business days, <strong>$500</strong>.</li>
         <li><strong>Monthly testing:</strong> from <strong>$2,500/month</strong>, about <strong>$100 per custom video</strong> with strategy, scripts, casting, filming and editing. Cheaper at volume.</li>
       </ul>
       <p style="margin-top:16px"><a href="/ugc-pricing/">Full breakdown on UGC pricing.</a></p>
@@ -244,7 +244,7 @@ const breadcrumbSchema = {
         </div>
         <div style="padding:20px;background:var(--off-white,#f7f7f7);border-radius:12px;border:1px solid var(--border,#e6e6e6)">
           <strong style="display:block;margin-bottom:4px">Start small</strong>
-          <p style="color:var(--soft,#4d4d49);margin:0;font-size:14px">A first batch of 10 shows more than any sales call.</p>
+          <p style="color:var(--soft,#4d4d49);margin:0;font-size:14px">A first batch of 10 shows more than any sales pitch.</p>
         </div>
         <div style="padding:20px;background:var(--off-white,#f7f7f7);border-radius:12px;border:1px solid var(--border,#e6e6e6)">
           <strong style="display:block;margin-bottom:4px">Look at cases with numbers</strong>
@@ -273,7 +273,7 @@ const breadcrumbSchema = {
         <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">Get 10 video ads in 5 days. I handle strategy, creators, editing, and testing — you see what scales.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
           <a class="btn" href={ORDER}>Order 10 videos &middot; $500</a>
-          <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn dew" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>

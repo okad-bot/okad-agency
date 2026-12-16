@@ -174,4 +174,4 @@ If you are comparing specific platforms and agencies, our [Biddyco alternatives 
 
 OKAD bundles creative strategy, production, and testing into one retainer — no separate strategy fees, no hidden add-ons, perpetual usage rights included. Start with a test package or go straight to a monthly plan.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

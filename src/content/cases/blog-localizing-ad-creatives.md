@@ -163,4 +163,4 @@ For brands scaling across markets, our [high-volume UGC production](/blog/blog-h
 
 OKAD produces and localizes ad creative across markets — from subtitle translation to full local creator shoots — as part of a creative strategy retainer. We handle creator sourcing in 40+ countries, script adaptation, dubbing, and testing. One team, all markets.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your current markets, monthly spend per market, and creative volume — we reply with a localization plan.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your current markets, monthly spend per market, and creative volume — we reply with a localization plan.

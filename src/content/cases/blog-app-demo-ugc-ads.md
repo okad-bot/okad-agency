@@ -158,4 +158,4 @@ For [SaaS and tech products](/blog/blog-saas-ad-creatives/), the approach is sim
 
 OKAD produces app demo ads across all three formats — screen recording, hands-on, and split-screen — as part of a full creative strategy service. We handle scripting, creator matching, recording, editing, and testing. No per-asset pricing. No retainer lock-in.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your app, your current CPI, and your target market — we reply with a specific plan.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your app, your current CPI, and your target market — we reply with a specific plan.

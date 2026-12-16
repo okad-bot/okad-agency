@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/okad-house.css';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 
 const services = [
   ['Web design', 'Sites on Framer, Webflow and Shopify. Clean layouts, fast loading, works on any screen.', 'var(--mint)'],
@@ -69,7 +69,7 @@ const arrowR = '<svg class="arr" width="54" height="48" viewBox="0 0 54 48" aria
             <h1>Websites & brands people <span class="cap v">get in 0.3 sec</span></h1>
             <p class="lead">We started as a design studio. 200+ websites and brands later, we still design the full pack: logo, site, deck and templates that look like one brand.</p>
             <div class="row">
-              <a class="btn" href={CALL} target="_blank" rel="noopener">Book a call</a>
+              <a class="btn" href={MAIL}>Email me</a>
               <a class="btn ghost" href="#work">See the work ↓</a>
             </div>
             <p class="alt-link">Looking for video ads? <a href="/">That's our main service →</a></p>
@@ -170,7 +170,7 @@ const arrowR = '<svg class="arr" width="54" height="48" viewBox="0 0 54 48" aria
             <blockquote>“Tell us what you need. We'll send a proposal with timeline and relevant work.”</blockquote>
             <p class="who"><span class="hand">Olga Kad Miller</span>Founder, OKAD</p>
             <div class="row">
-              <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a call</a>
+              <a class="btn dew" href={MAIL}>Email me</a>
               <button type="button" class="btn ghost copy-email" data-email="olga@okad.agency" title="Click to copy">olga@okad.agency</button>
             </div>
                       </div>
@@ -193,7 +193,7 @@ const arrowR = '<svg class="arr" width="54" height="48" viewBox="0 0 54 48" aria
   </div>
 
   <div class="okh mbar" id="mbar" hidden>
-    <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a call</a>
+    <a class="btn dew" href={MAIL}>Email me</a>
   </div>
   <script>
     const mbar = document.getElementById('mbar');

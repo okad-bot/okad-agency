@@ -152,4 +152,4 @@ For brands building [AI creative workflows](/blog/blog-ai-creative-workflow/) or
 
 OKAD produces AI-generated and human-created ad content under one workflow. Every deliverable includes human creative direction, perpetual usage rights, and copyright-eligible compositions. No legal grey areas.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
