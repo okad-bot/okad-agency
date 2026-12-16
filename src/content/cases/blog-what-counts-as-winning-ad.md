@@ -135,4 +135,4 @@ This system means the client never has to ask "is the creative working?" The dat
 
 OKAD runs creative testing as a system, not a guessing game. Research, briefs, production, testing, and reporting — in one retainer. No per-asset pricing. No retainer lock-in.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

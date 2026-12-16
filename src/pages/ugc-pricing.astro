@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/okad-house.css';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 const ORDER = '/#offer';
 
 const creatorRates = [
@@ -14,7 +14,7 @@ const creatorRates = [
 ];
 
 const myPrices = [
-  { plan: 'Starter, no call', price: '$500', what: 'Testing plan + 10 ready-to-run videos (AI or creator library), 5 business days' },
+  { plan: 'Starter, order online', price: '$500', what: 'Testing plan + 10 ready-to-run videos (AI or creator library), 5 business days' },
   { plan: 'Monthly testing', price: 'from $2,500/month', what: 'Strategy, scripts, casting, filming, editing, a data loop' },
   { plan: 'Custom creator video', price: 'about $100', what: 'All-in: strategy, script, casting, footage, editing. Cheaper at volume' },
   { plan: 'AI and B-roll videos', price: 'less than custom', what: 'AI product visuals, generated scenes, B-roll' },
@@ -190,10 +190,10 @@ const breadcrumbSchema = {
     <section style="background:var(--stage,#111);padding:80px 24px;text-align:center">
       <div style="max-width:700px;margin:0 auto">
         <h2 style="color:#fff;font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:16px">Get 10 videos for $500</h2>
-        <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">A testing plan and 10 ready-to-run videos in 5 business days. No call needed.</p>
+        <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">A testing plan and 10 ready-to-run videos in 5 business days. Ordered online.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
           <a class="btn" href={ORDER}>Order now</a>
-          <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn dew" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>

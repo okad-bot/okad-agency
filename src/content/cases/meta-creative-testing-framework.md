@@ -95,4 +95,4 @@ A supplement brand used the same idea on a smaller scale: 16 creator videos, 48 
 
 ## Want me to run this for you?
 
-The **$500 starter** gives you a testing plan for your account and 10 ready-to-run videos in 5 business days, no call needed. For ongoing testing, [book a call](https://calendly.com/okad_calls/first).
+The **$500 starter** gives you a testing plan for your account and 10 ready-to-run videos in 5 business days, ordered online. For ongoing testing, [email me](mailto:olga@okad.agency?subject=New%20project).

@@ -106,4 +106,4 @@ Round 2: five creators, ten new trend formats, ~63 videos, each script assigned 
 
 ---
 
-**Want this for your product?** Research in week 1, 50–70 hypotheses in week 2, production in weeks 3–4, a results map in weeks 5–6. [Book a call →](/#contact)
+**Want this for your product?** Research in week 1, 50–70 hypotheses in week 2, production in weeks 3–4, a results map in weeks 5–6. [Email me →](/#contact)

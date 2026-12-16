@@ -34,7 +34,7 @@ Full disclosure: I run a UGC agency, OKAD, and it's on this list. I've tried to 
 
 ## 1. OKAD
 
-Video ad creative testing for e-commerce and apps. Research, scripts, 600+ vetted creators, native editing, and a look at the numbers after every batch. You can start without a call: 10 ready-to-run videos and a testing plan for $500 in 5 business days. Monthly plans from $2,500.
+Video ad creative testing for e-commerce and apps. Research, scripts, 600+ vetted creators, native editing, and a look at the numbers after every batch. You can start online: 10 ready-to-run videos and a testing plan for $500 in 5 business days. Monthly plans from $2,500.
 
 Proof: for a consumer AI app I made 160+ ads in four months, with cost per customer 35% below the account average ([case](/cases/creative-testing-ai-app-meta-ads)). For ZenToes, a Walmart launch batch built from existing footage with zero new shoots ([case](/cases/zentoes-walmart-launch-ads)).
 
@@ -91,7 +91,7 @@ HireInfluence is an award-winning, full-service influencer marketing agency that
 2. **Ask what happens after launch.** A good agency reads hook rate, CTR and CPA and changes the next batch.
 3. **Ask for hook variations.** 3 to 5 per video should be standard.
 4. **Check usage rights.** Paid ad usage and its length should be in the price.
-5. **Start small.** A first batch of 10 shows more than any sales call.
+5. **Start small.** A first batch of 10 shows more than any sales pitch.
 6. **Look at cases with numbers,** not just a reel of nice videos.
 
 Before you start with anyone, read [how to brief a creative agency](/blog/blog-how-to-brief-a-creative-agency). For costs, see [UGC pricing](/ugc-pricing/).

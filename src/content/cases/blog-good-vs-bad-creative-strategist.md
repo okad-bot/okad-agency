@@ -64,7 +64,7 @@ A strategist who fights to keep underperformers alive — "let's just give it mo
 
 A brief from a good strategist is a complete instruction set. It includes the target audience, the pain point, the angle, the hook concept, the format, the CTA, reference examples, and do-not-do notes. A creator or editor should be able to execute it without a single clarifying question.
 
-This matters because creative production scales on brief quality. If every brief requires a 30-minute call to explain what the strategist actually wants, your production pipeline bottlenecks at one person. At OKAD, briefs follow a standardized template refined over hundreds of campaigns. When the team produced [60 videos per month for YourChristianDate](/cases/your-christian-date-broll-content/), every brief was self-contained — the creator shot the content from the brief alone, no back-and-forth needed.
+This matters because creative production scales on brief quality. If every brief requires a 30-minute back-and-forth to explain what the strategist actually wants, your production pipeline bottlenecks at one person. At OKAD, briefs follow a standardized template refined over hundreds of campaigns. When the team produced [60 videos per month for YourChristianDate](/cases/your-christian-date-broll-content/), every brief was self-contained — the creator shot the content from the brief alone, no back-and-forth needed.
 
 The benchmark: a good strategist should produce enough testable concepts to outpace ad fatigue — typically 20 to 40 new ad variations per cycle. If output is consistently low, ask what is slowing them down. It is usually brief quality — they are spending time explaining instead of writing.
 

@@ -185,7 +185,7 @@ Agencies are not trying to squeeze your maximum budget out of you. We are trying
 Once we receive your brief, here is what we do with it:
 
 1. **Internal review.** The team reads the brief and flags questions or missing information. This takes one to two business days.
-2. **Clarification call.** We schedule a 30-minute call to fill gaps, align on priorities, and confirm scope. This is not a sales call — it is a working session.
+2. **Clarification round.** We send our questions in writing to fill gaps, align on priorities, and confirm scope. This is not a sales pitch — it is a working exchange.
 3. **Proposal.** We send a scoped proposal with deliverables, timeline, and cost. You approve, request changes, or decline. No pressure.
 4. **Kickoff.** Once approved, we start with a kickoff meeting where we walk through the brief together with the full team.
 
@@ -197,7 +197,7 @@ Every hour you spend on the brief saves three to five hours in revisions, misali
 
 For website projects specifically, our guide on [how to design a website that converts](/blog/blog-how-to-design-a-website-that-converts/) shows the structural principles we apply. We built our intake process around these seven sections because they work. They give our designers and developers what they need to move fast and deliver work that hits the mark on the first or second round — not the fifth.
 
-If you have a project in mind, [start a project](/#contact) and send us your brief. If you want to talk through scope before writing anything, [book a call](/#contact) and we will help you figure out what you need.
+If you have a project in mind, [start a project](/#contact) and send us your brief. If you want to talk through scope before writing anything, [email me](/#contact) and we will help you figure out what you need.
 
 ## Work With OKAD
 

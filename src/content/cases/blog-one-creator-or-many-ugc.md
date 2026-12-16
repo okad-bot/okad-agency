@@ -168,4 +168,4 @@ The brands that scale their [UGC programs](/blog/blog-ugc-video-ads-that-convert
 
 OKAD sources, briefs, and manages UGC creators as part of every production package. One retainer covers strategy, creator matching, filming coordination, editing, and delivery. No per-creator markups. No sourcing fees.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

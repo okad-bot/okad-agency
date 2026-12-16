@@ -155,4 +155,4 @@ For a detailed breakdown of how [UGC creator rates](/blog/blog-ugc-creator-rates
 
 OKAD includes perpetual usage rights, all-platform licensing, and raw file access in every engagement. No renewal fees. No platform restrictions. No surprises.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

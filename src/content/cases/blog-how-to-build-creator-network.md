@@ -121,7 +121,7 @@ Every new creator goes through the same onboarding:
 1. **Contract.** Scope, payment terms, content rights, exclusivity (if any), termination clause. Keep it to one page.
 2. **Brand guidelines.** Tone of voice, visual style, do's and don'ts, product messaging. Keep it visual — examples beat paragraphs.
 3. **Content library.** 10 to 15 example videos that represent the quality and style bar. Include both good examples and "what not to do" examples.
-4. **Kickoff call.** 15-minute 1-on-1 video call with the community manager. Walk through the brief, answer questions, set expectations for the first week.
+4. **Kickoff.** A short 1-on-1 onboarding with the community manager. Walk through the brief, answer questions, set expectations for the first week.
 5. **First assignment.** One piece of content due within 48 hours. Review it immediately and give detailed feedback. This sets the pace and quality standard.
 
 The first week defines the relationship. Slow onboarding produces slow creators.

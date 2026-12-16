@@ -119,4 +119,4 @@ The same impulse-purchase testing methodology that works for premium retail appl
 
 OKAD produces ad creative and runs structured testing programs for brands across food, DTC, and retail — from strategy and scripts to production and performance reporting. No per-asset pricing. No retainer lock-in.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

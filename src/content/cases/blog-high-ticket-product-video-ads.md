@@ -171,4 +171,4 @@ High-ticket brands that track only first-purchase ROAS consistently underspend o
 
 OKAD produces full-funnel video ad creative for high-ticket brands — from awareness hooks to conversion testimonials, with creator casting matched to your buyer persona. Strategy, scripts, production, and [performance tracking](/blog/blog-ugc-video-ads-that-convert/) under one retainer.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your product price point, current ad spend, and target CPA — we will reply with a specific creative plan.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your product price point, current ad spend, and target CPA — we will reply with a specific creative plan.

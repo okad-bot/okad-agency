@@ -164,4 +164,4 @@ The [localization approach](/blog/blog-localizing-ad-creatives/) scales linearly
 
 OKAD builds ad creative systems for multi-location beauty brands — UGC collection frameworks, AI-generated assets, template libraries, and ongoing production under one retainer. No per-location pricing surprises.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your number of locations and monthly ad budget — we will reply with a specific production plan.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your number of locations and monthly ad budget — we will reply with a specific production plan.

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/okad-house.css';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 const ORDER_STARTER = 'mailto:olga@okad.agency?subject=Starter%20pack%20%E2%80%94%2010%20videos%20for%20%24500&body=Product%20link%3A%0AWhere%20you%20run%20ads%20(Meta%20%2F%20TikTok)%3A%0AAI%20or%20creator%20footage%3A%0A';
 
 const guides = [
@@ -58,7 +58,7 @@ const stats = [
         <p class="lead">UGC video ads outperform polished brand content on Meta and TikTok because they look like real people talking, not like commercials. We handle the entire pipeline — research, scripts, creator matching, filming, editing, and creative testing — so you get ads that feel native and sell.</p>
         <div class="row" style="margin-top:32px">
           <a class="btn" href="#cta">Order 10 videos &middot; $500</a>
-          <a class="btn ghost" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn ghost" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>
@@ -135,7 +135,7 @@ const stats = [
         <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">Get 10 video ads in 5 days. We handle strategy, creators, editing, and testing — you see what scales.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
           <a class="btn" href={ORDER_STARTER}>Order 10 videos &middot; $500</a>
-          <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a free strategy call</a>
+          <a class="btn dew" href={MAIL}>Email me for a strategy review</a>
         </div>
       </div>
     </section>

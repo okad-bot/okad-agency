@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import '../styles/okad-home2.css';
 import fs from 'node:fs';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 const EMAIL = 'olga@okad.agency';
 const CASE1 = '/cases/creative-testing-ai-app-meta-ads';
 const CASE2 = '/cases/drawing-app-faceless-ugc';
@@ -92,7 +92,7 @@ const quotes = [
 ];
 
 const faqs = [
-  ['Can we work without a call?', "Yes. Email me at olga@okad.agency. Within 24 business hours I reply with what I'd test first and the price. You pay by link and I start."],
+  ['How do we start?', "Email me at olga@okad.agency. Within 24 business hours I reply with what I'd test first and the price. You pay by link and I start."],
   ['How fast do I get the first ads?', 'First ads in 5 business days. UGC with new creators takes 2 to 3 weeks.'],
   ['What if nothing works?', 'Some ads will lose, that\'s what a test is for. At the start I ask how bold you want to go: safer ideas built on what already works for you and your competitors, or new ideas that can win big or flop. At minimum you get a tested answer. At best, a new winner. Tests need enough volume, so I plan them with enough ads.'],
   ['Where are your creators?', 'In every big market: the US, UK, Europe, the Middle East, Asia and more. Any age, look and background. Any language.'],
@@ -121,7 +121,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
         <h1>Fresh ads, <span class="circ">fast.</span> <span class="cap">A <mark>strategist</mark> behind every one.</span></h1>
         <p class="lead">New ads and organic content every month, tested, with a clear answer on what to make next.</p>
         <div class="btns">
-          <a class="btn" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn" href={MAIL}>Email me</a>
           <button type="button" class="btn line cp" data-copy={EMAIL}>{EMAIL} <span>copy</span></button>
         </div>
         <div class="rail-top">
@@ -207,7 +207,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
           <blockquote>"This is super, exactly the type of research and detail I was after to validate why to proceed with each test and how to track and identify the winning variable easily."</blockquote>
           <figcaption><b>Thomas G.</b>Founder, UK socks brand</figcaption>
         </figure>
-        <a class="btn full" href={CALL} target="_blank" rel="noopener">Book a call</a>
+        <a class="btn full" href={MAIL}>Email me</a>
       </div>
     </section>
 
@@ -229,7 +229,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
             </div>
             <p class="note">UGC creator fees on top.</p>
             <ul class="ticks"><li>Strategy, test plan and every script</li><li>New hooks on the ads that work</li><li>I read your results after every batch and plan the next one</li></ul>
-            <a class="btn dew full" href={CALL} target="_blank" rel="noopener">Book a call</a>
+            <a class="btn dew full" href={MAIL}>Email me</a>
             <a class="link" href="#test">or start with a $2,500 test</a>
             <p class="copy dk"><button type="button" class="cp" data-copy={EMAIL}>{EMAIL} <span>copy</span></button></p>
           </div>
@@ -243,8 +243,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
             <p class="note">UGC creator fees on top.</p>
             <div class="days">{testDays.map(([d, t]) => <p><b>{d}</b>{t}</p>)}</div>
             <p class="credit">Liked the results? Your first month starts right after the test.</p>
-            <a class="btn full" href={CALL} target="_blank" rel="noopener">Book a call to start</a>
-            <a class="link" href="#start">or start without a call</a>
+            <a class="btn full" href={MAIL}>Email me to start</a>
           </div>
 
           <div class="card path">
@@ -252,7 +251,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
             <h3>For apps and new brands</h3>
             <p class="price">from $3,500 <span>/ month</span></p>
             <p class="fit">A content plan, scripts, and Reels and TikToks from your footage, creators or AI. Starting from zero is fine. What works in organic becomes your first ads.</p>
-            <a class="btn line full" href={CALL} target="_blank" rel="noopener">Book a call</a>
+            <a class="btn line full" href={MAIL}>Email me</a>
           </div>
 
           <div class="card path">
@@ -261,7 +260,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
             <p class="price">from $2,500 <span>/ month</span></p>
             <p class="fit">No strategy, just the ads you ask for.</p>
             <div class="pp"><span>Re-edits</span><b>from $75</b><span>UGC with creators</span><b>from $150 + creator fee</b><span>AI video</span><b>from $300</b><span>Static ads</span><b>from $75</b></div>
-            <a class="btn line full" href={CALL} target="_blank" rel="noopener">Book a call</a>
+            <a class="btn line full" href={MAIL}>Email me</a>
           </div>
         </div>
       </div>
@@ -275,7 +274,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
           <h3>I'm a creative strategist who still makes ads with my own hands</h3>
           <ul class="ticks"><li>10,000+ ads and posts for 100+ brands</li><li>Many of my own videos passed 1M views</li><li>I edit a big part of the ads myself</li></ul>
           <p class="team">I lead the strategy and write every script. Editors, a designer and 3,000+ creators make the ads with me. You always talk to me.</p>
-          <a class="btn dew full" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn dew full" href={MAIL}>Email me</a>
           <p class="copy dk"><button type="button" class="cp" data-copy={EMAIL}>{EMAIL} <span>copy</span></button></p>
           <p class="soc"><a href="https://www.linkedin.com/in/o-kad/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.instagram.com/by.okad/" target="_blank" rel="noopener">@by.okad</a><a href="https://www.youtube.com/@okad_agency" target="_blank" rel="noopener">YouTube</a></p>
         </div>
@@ -307,14 +306,14 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
       <div class="w">
         <h2>Two ways to <em>start</em></h2>
         <div class="two">
-          <div class="way call">
-            <p class="step">With a call</p>
+          <div class="way review">
+            <p class="step">Ad review</p>
             <h3>Show me your ads</h3>
-            <p>A short video call. I look at your ads and your competitors with you and say what I'd test first. Most clients start here.</p>
-            <a class="btn full" href={CALL} target="_blank" rel="noopener">Book a call</a>
+            <p>Send me your last ads, or the ad account. I look at them and your competitors and write back what I'd test first. Most clients start here.</p>
+            <a class="btn full" href={`mailto:${EMAIL}?subject=Ad%20review`}>Send my ads</a>
           </div>
-          <div class="way nocall">
-            <p class="step">Without a call</p>
+          <div class="way project">
+            <p class="step">New project</p>
             <h3>Email me</h3>
             <p>Tell me about your product and what you need. I'll reply within 24 business hours with what I'd test first and the price.</p>
             <a class="btn full" href={`mailto:${EMAIL}?subject=New%20project`}>Email me</a>
@@ -327,7 +326,7 @@ const logos = [...clientLogos, ...Array.from({ length: 19 }, (_, i) => `/logos/l
   </div>
 
   <div class="k2 mbar" id="mbar" hidden>
-    <a class="btn" href={CALL} target="_blank" rel="noopener">Book a call</a>
+    <a class="btn" href={MAIL}>Email me</a>
     <a class="btn dew" href={`mailto:${EMAIL}?subject=New%20project`}>Email me</a>
   </div>
 

@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import '../styles/okad-house.css';
 
-const CALL = 'https://calendly.com/okad_calls/first';
+const MAIL = 'mailto:olga@okad.agency?subject=New%20project';
 const ORDER = '/#offer';
 
 const painPoints = [
@@ -82,7 +82,7 @@ const breadcrumbSchema = {
         <p style="margin-top:16px;color:var(--soft,#4d4d49)">From a recent project: 16 creator videos became 48 testable ads. Problem-callout hooks beat benefit hooks by 40%.</p>
         <div class="row" style="margin-top:32px">
           <a class="btn" href={ORDER}>Order 10 videos &middot; $500</a>
-          <a class="btn ghost" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn ghost" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>
@@ -166,7 +166,7 @@ const breadcrumbSchema = {
     <section style="max-width:900px;margin:0 auto;padding:48px 24px">
       <h2 style="font-size:clamp(1.5rem,3vw,2rem);margin-bottom:16px">Pricing</h2>
       <ul style="list-style:none;padding:0;display:grid;gap:10px;color:var(--soft,#4d4d49);font-size:15px">
-        <li><strong>Starter, no call:</strong> 10 ready-to-run videos, a testing plan, 5 business days, <strong>$500</strong>.</li>
+        <li><strong>Starter, order online:</strong> 10 ready-to-run videos, a testing plan, 5 business days, <strong>$500</strong>.</li>
         <li><strong>Monthly testing:</strong> from <strong>$2,500/month</strong>, about <strong>$100 per custom video</strong> with strategy, scripts, casting, filming and editing.</li>
       </ul>
       <p style="margin-top:16px"><a href="/ugc-pricing/">Full breakdown on UGC pricing</a> · <a href="/blog/best-ugc-agencies/">Compare agencies</a></p>
@@ -189,10 +189,10 @@ const breadcrumbSchema = {
     <section style="background:var(--stage,#111);padding:80px 24px;text-align:center">
       <div style="max-width:700px;margin:0 auto">
         <h2 style="color:#fff;font-size:clamp(1.5rem,3vw,2.2rem);margin-bottom:16px">Ready to test supplement ads that don't get flagged?</h2>
-        <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">10 compliant, tested videos in 5 business days. No call needed.</p>
+        <p style="color:var(--stage-soft,#8e8e8e);margin-bottom:32px">10 compliant, tested videos in 5 business days. Ordered online.</p>
         <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
           <a class="btn" href={ORDER}>Order 10 videos &middot; $500</a>
-          <a class="btn dew" href={CALL} target="_blank" rel="noopener">Book a call</a>
+          <a class="btn dew" href={MAIL}>Email me</a>
         </div>
       </div>
     </section>

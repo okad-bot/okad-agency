@@ -161,4 +161,4 @@ For a full breakdown of what agencies charge at each volume tier, see our [UGC a
 
 OKAD delivers creative strategy and ad production as one service — from research and briefs to tested, scaling creatives. No per-asset pricing surprises. No retainer lock-in.
 
-**[See pricing and book a call](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.
+**[See pricing](/pricing)** · Or email [olga@okad.agency](mailto:olga@okad.agency) with your monthly ad spend and goals.

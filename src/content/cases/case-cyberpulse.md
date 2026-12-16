@@ -47,7 +47,7 @@ We assembled a hybrid team:
 - **Automotive Copywriter:** expert writing and research
 - **Designer:** car visuals, infographics, Instagram assets
 - **Collaboration tools:** Telegram + Notion for streamlined workflow
-- **Strategy calls:** regular client reviews to track performance and adjust direction
+- **Strategy reviews:** regular client reviews to track performance and adjust direction
 
 ![Cyber Pulse team collaboration workflow in Notion](https://framerusercontent.com/images/Q8IgqRaW2gkSXbcQLXyqXeBADI.png?width=2800&height=1860)
 

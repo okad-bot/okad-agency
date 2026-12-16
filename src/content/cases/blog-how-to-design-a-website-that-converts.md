@@ -60,7 +60,7 @@ This does not mean one button per page. It means one *intent* per section. If yo
 
 **Contrast is mandatory.** The button must be the highest-contrast element in its section. If your background is white and your brand color is light blue, that light blue button will disappear. Use a darker shade or a complementary color.
 
-**Action-oriented copy.** "Get started" outperforms "Submit." "See our work" outperforms "Portfolio." "Book a free call" outperforms "Contact us." The button text should describe what happens next, not label a page.
+**Action-oriented copy.** "Get started" outperforms "Submit." "See our work" outperforms "Portfolio." "Send my ads" outperforms "Contact us." The button text should describe what happens next, not label a page.
 
 **Repeat the primary CTA.** On long-scroll pages, the main CTA should appear at minimum three times: above the fold, after your strongest proof section, and at the bottom. Visitors who scroll to the end without converting need one more prompt. For our [website design projects](/design), we always wire in a sticky CTA on mobile that stays visible during scroll — it consistently outperforms static buttons.
 
@@ -193,7 +193,7 @@ A website that converts is not about trends, gradients, or the latest design fra
 
 If your current website gets traffic but does not generate leads, the problem is almost certainly structural — not aesthetic. Our guide on [website redesign ROI](/blog/blog-website-redesign-roi/) covers how to measure the business impact of fixing these issues. The fixes outlined above will make a measurable difference. If you are working with an agency on a redesign, our guide on [how to brief a creative agency](/blog/blog-how-to-brief-a-creative-agency/) ensures you get the right outcome on the first round.
 
-For examples of conversion-focused design in action, see our [Jumpman website case study](/cases/case-jumpman-website-main/) and our [design services page](/design/). We design websites built around these principles. If you want a site that performs, not just one that looks good, [see how we work](/design) or [book a call directly](https://calendly.com/nickel-okad/30min). We will audit your current site and tell you exactly what is costing you conversions — no pitch, just specifics.
+For examples of conversion-focused design in action, see our [Jumpman website case study](/cases/case-jumpman-website-main/) and our [design services page](/design/). We design websites built around these principles. If you want a site that performs, not just one that looks good, [see how we work](/design) or [email me directly](mailto:olga@okad.agency?subject=New%20project). We will audit your current site and tell you exactly what is costing you conversions — no pitch, just specifics.
 
 ## Work With OKAD
 

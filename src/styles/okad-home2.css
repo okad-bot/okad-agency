@@ -217,8 +217,8 @@
 .k2 .micro a{font-weight:600;text-decoration:underline;color:var(--ink)}
 .k2 .two{display:grid;gap:12px}
 .k2 .way{border-radius:24px;padding:22px}
-.k2 .way.call{background:var(--dew)}
-.k2 .way.nocall{background:#fff;border:1.5px solid var(--ink)}
+.k2 .way.review{background:var(--dew)}
+.k2 .way.project{background:#fff;border:1.5px solid var(--ink)}
 .k2 .way h3{font-size:30px;line-height:1;margin:8px 0 8px}
 .k2 .way>p{font-size:15px}
 .k2 .way ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:s}
