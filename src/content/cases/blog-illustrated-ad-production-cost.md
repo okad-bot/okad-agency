@@ -178,7 +178,7 @@ For brands comparing agency pricing to other models, our [creative agency pricin
 
 ![OKAD produced AI-generated nursery lifestyle images for DaDaDa Baby — 40+ images across 6 channels, zero photo shoots](/images/cases/covers/okad-case-13-dadada-baby.webp)
 
-*AI-generated lifestyle imagery for DaDaDa Baby — 40+ product images across 6 retail channels, no photographer needed. [See the case study](/cases/case-13-ai-nursery-lifestyle-images/).*
+*AI-generated lifestyle imagery for DaDaDa Baby — 40+ product images across 6 retail channels, no photographer needed. [See the case study](/cases/baby-furniture-ai-product-visuals/).*
 
 ## Work With OKAD
 
