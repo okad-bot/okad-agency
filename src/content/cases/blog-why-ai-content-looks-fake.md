@@ -58,7 +58,7 @@ Working with a fine jewelry brand over 6+ months of continuous production, we re
 
 The same applies when building lifestyle scenes around products. For [Dadada Baby](/cases/baby-furniture-ai-product-visuals/), we generated 40+ nursery lifestyle images. Every composition placed the crib or dresser off-center, with the room extending beyond the frame. The images look like a photographer walked into a real nursery and chose an angle — not like a product was placed in the mathematical center of a generated room.
 
-See the full production approach in our [AI content production case](/cases/ai-content-case/).
+See the full production approach in our [AI content production case](/cases/ai-jewelry-content/).
 
 ## Rule 2: Real, Matte, Imperfect
 
@@ -121,7 +121,7 @@ The workflow for each sequence looked like this:
 
 The results: 12,354 likes across 6 posts. The content performed because every visual choice was intentional. AI filled in the gaps, but it never decided the frame.
 
-This philosophy — "AI never decides the frame" — applies to our [AI content production case](/cases/ai-content-case/) as well. For the jewelry brand, hand-composed key frames established composition and lighting, then AI generated variations within those locked parameters.
+This philosophy — "AI never decides the frame" — applies to our [AI content production case](/cases/ai-jewelry-content/) as well. For the jewelry brand, hand-composed key frames established composition and lighting, then AI generated variations within those locked parameters.
 
 The Key Frame Method works because it solves the core problem of AI video: unpredictable creative decisions compounding across frames. When AI decides frame 1, every subsequent frame inherits those decisions. By locking the important frames, you constrain the space of possibilities to outputs that serve your creative intent. The AI interpolation between well-chosen frames is surprisingly good. The AI selection of what those frames should be is consistently bad.
 
