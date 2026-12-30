@@ -68,7 +68,6 @@ rsync -a --delete \
   --exclude='cases/drawing-app-faceless-ugc/' \
   --exclude='cases/dreambound-career-training-ads/' \
   --exclude='cases/edtech-app-ugc-social-content/' \
-  --exclude='cases/fragstore-content-factory/' \
   --exclude='cases/gut-health-brand-story-ads/' \
   --exclude='cases/high-converting-video-ads-for-dtc-brands/' \
   --exclude='cases/high-roas-ugc-ads/' \

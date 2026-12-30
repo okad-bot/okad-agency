@@ -5,7 +5,7 @@ title: "Video Ads for High-Ticket Products: How to Sell €700+ Items on Meta [2
 description: "How to produce video ads that sell high-ticket products on Meta — funnel-stage creative, long-form video strategy, CPA benchmarks, and retargeting frameworks for products priced €500 and above."
 type: blog
 lang: en
-cover: "/images/cases/covers/okad-case-07-fragstore.webp"
+cover: "/images/cases/covers/okad-case-05-ai-video.webp"
 coverAlt: "High-ticket product video ad strategy for Meta advertising"
 faqs:
   - q: "What CPA should I expect for high-ticket products on Meta?"
@@ -163,9 +163,9 @@ The ROI math that justifies high CPAs: if your product sells for €700 with a 5
 
 High-ticket brands that track only first-purchase ROAS consistently underspend on acquisition. The ones that factor in [lifetime value and repeat purchase rates](/blog/blog-creative-testing-for-dtc/) can afford higher CPAs and outbid competitors for the best audiences. Knowing [what counts as a winning ad](/blog/blog-what-counts-as-winning-ad/) at these price points is critical — the metrics look different from DTC impulse buys. And for brands deciding between [one creator or a diverse roster](/blog/blog-one-creator-or-many-ugc/), the high-ticket answer is almost always multiple creators matched to your buyer persona.
 
-![OKAD produced UGC testimonial and product video ads for a premium fragrance retailer — longer-form creative drove 4x higher ROAS than short product clips](/images/cases/covers/okad-case-07-fragstore.webp)
+![OKAD produced UGC testimonial and product video ads for a premium fragrance retailer — longer-form creative drove 4x higher ROAS than short product clips](/images/cases/covers/okad-case-05-ai-video.webp)
 
-*For this premium retailer, OKAD produced longer-form UGC testimonials that addressed buyer objections directly. The result: buyers needed to hear the story behind the price, and the longer format gave them the confidence to purchase. [See the full approach](/cases/fragstore-content-factory/).*
+*For this premium retailer, OKAD produced longer-form UGC testimonials that addressed buyer objections directly. The result: buyers needed to hear the story behind the price, and the longer format gave them the confidence to purchase.*
 
 ## Work With OKAD
 

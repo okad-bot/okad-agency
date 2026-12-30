@@ -5,7 +5,7 @@ title: "Restaurant Ad Creative Testing: QSR, Fast-Casual, and Delivery [2026]"
 description: "How restaurants test ad creative on Meta and TikTok: three formats that drive orders, local targeting tips, and a testing framework for QSR, fast-casual, and delivery brands."
 type: blog
 lang: en
-cover: "/images/cases/covers/okad-case-07-fragstore.webp"
+cover: "/images/cases/covers/okad-case-05-ai-video.webp"
 coverAlt: "Restaurant ad creative testing framework for QSR and delivery brands"
 faqs:
   - q: "How many ad creatives should a restaurant test per month?"
@@ -111,9 +111,9 @@ For multi-location restaurants, centralize creative production. One creative tea
 
 The same impulse-purchase testing methodology that works for premium retail applies to QSR — fast [creative rotation](/blog/blog-creative-testing-for-dtc/), clear CTAs, strong visuals in the first frame.
 
-![OKAD creative testing methodology applied across retail and food brands — fast rotation, structured testing, data-driven scaling](/images/cases/covers/okad-case-07-fragstore.webp)
+![OKAD creative testing methodology applied across retail and food brands — fast rotation, structured testing, data-driven scaling](/images/cases/covers/okad-case-05-ai-video.webp)
 
-*OKAD applies the same structured creative testing methodology across retail and restaurant brands — [see the full case study](/cases/fragstore-content-factory/).*
+*OKAD applies the same structured creative testing methodology across retail and restaurant brands.*
 
 ## Work With OKAD
 

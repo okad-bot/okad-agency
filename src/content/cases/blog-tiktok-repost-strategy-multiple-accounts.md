@@ -5,7 +5,7 @@ title: "TikTok Repost Strategy: How to Multiply Content Across Accounts and Plat
 description: "How to repurpose one video across TikTok, Instagram Reels, YouTube Shorts, and multiple brand accounts — with staggering schedules, platform-specific adaptations, and tracking frameworks that prevent overlap and maximize reach."
 type: blog
 lang: en
-cover: "/images/cases/covers/okad-case-07-fragstore.webp"
+cover: "/images/cases/covers/okad-case-05-ai-video.webp"
 coverAlt: "TikTok repost strategy — multiply content across accounts and platforms"
 faqs:
   - q: "Can I post the same video on TikTok and Instagram Reels?"

@@ -5,7 +5,7 @@ title: "How to Turn Your Agency Into a RaaS Business"
 description: "A transformation guide for agency owners moving from retainers and hourly billing to Results as a Service. Covers operational changes, team restructuring, client communication, and real examples of agencies that made the switch."
 type: blog
 lang: en
-cover: "/images/cases/covers/okad-case-07-fragstore.webp"
+cover: "/images/cases/covers/okad-case-05-ai-video.webp"
 coverAlt: "Transform your agency into a RaaS business"
 faqs:
   - q: "Can any agency switch to RaaS?"

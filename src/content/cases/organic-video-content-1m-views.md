@@ -92,6 +92,6 @@ Across all five cases, the organic content system follows the same structure:
 
 ## Content Factory Economics
 
-FS Holding (anime figurines, Cyprus) illustrates the economics. They needed volume — an entire content pipeline. We proposed a "mini content factory": creators as semi-permanent brand collaborators, not one-off influencers.
+One retail client illustrates the economics. They needed volume — an entire content pipeline. We proposed a "mini content factory": creators as semi-permanent brand collaborators, not one-off influencers.
 
 We evaluated 3 approaches: traditional SMM at $155/video, content factory at **$32/video**, or hybrid. The client chose 40 high-quality videos/month at $2,760. The $32/video content factory model vs $155/video traditional production is a 5x cost reduction that makes volume strategy financially sustainable.

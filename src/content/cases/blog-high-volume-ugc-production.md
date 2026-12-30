@@ -103,11 +103,7 @@ The most efficient cadence for high-volume production:
 - Assets formatted for each platform
 - Uploaded to ad accounts and launched
 
-![Fragstore content creator — part of a weekly production cycle producing 40 videos per month](/images/cases/fragstore-content-factory/fs/creator1.jpg)
-
 This cadence produces 15–25 finished assets per week (60–100 per month) with a team of 10–15 active creators.
-
-![Fragstore content creator — part of a weekly production cycle producing 40 videos per month](/images/cases/fragstore-content-factory/fs/creator1.jpg)
 
 ### 4. Quality Control at Scale
 
