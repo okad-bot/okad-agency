@@ -76,7 +76,6 @@ rsync -a --delete \
   --exclude='cases/lookalikey-ugc-ads/' \
   --exclude='cases/myproteene/' \
   --exclude='cases/organic-video-content-1m-views/' \
-  --exclude='cases/shuggle/' \
   --exclude='cases/smalltalk2me-social-content/' \
   --exclude='cases/static-ad-creatives-digital-products/' \
   --exclude='cases/supplement-brand-ugc-ad-testing/' \
